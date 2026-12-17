@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote  name="mainline"
+           fetch="https://github.com/me-cafebabe-aosp-mainline"
+           revision="lineage-24.0" />
+
+  <!-- Mainline Project -->
+  <project name="android_device_mainline_common" path="device/mainline/common" remote="mainline" />
+  <project name="android_external_drm_hwcomposer-upstream" path="external/drm_hwcomposer-upstream" remote="mainline" />
+  <project name="android_external_libdisplay-info-upstream" path="external/libdisplay-info-upstream" remote="mainline" />
+  <project name="android_external_minigbm-upstream" path="external/minigbm-upstream" remote="mainline" />
+  <project name="android_external_linux-firmware-mainline" path="external/linux-firmware-mainline" remote="mainline" />
+  <project name="android_external_mesa" path="external/mesa" remote="mainline" />
+  <project name="android_prebuilts_mesa-build-dep" path="prebuilts/mesa-build-dep" remote="mainline" />
+  <project name="android_hardware_mainline_common" path="hardware/mainline/common" remote="mainline" />
+  <project name="android_external_alsa-lib" path="external/alsa-lib" remote="mainline" />
+  <project name="android_external_alsa-ucm-conf" path="external/alsa-ucm-conf" remote="mainline" />
+  <project name="android_vendor_mainline" path="vendor/mainline" remote="mainline" />
+  <project name="android_external_libdrm-upstream" path="external/libdrm-upstream" remote="mainline" />
+  <project name="android_kernel_mainline_configs" path="kernel/mainline/configs" remote="mainline" />
+
+</manifest>

@@ -1,7 +1,7 @@
-# AOSP Hardware SLSI manifest
+# AOSP Mainline manifest
 
 ```
-git clone https://github.com/samsungexynos850/local_manifests.git -b slsi .repo/local_manifests
+git clone https://github.com/samsungexynos850/local_manifests.git -b mainline .repo/local_manifests
 ```
 Then to sync up:
 ```
